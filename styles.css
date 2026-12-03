@@ -181,6 +181,27 @@ h1 {
   font-size: 12.5px;
   line-height: 20px;
 }
+.article-card .article-byline {
+  margin-top: 12px;
+  color: #7a8794;
+  font-size: 11px;
+  font-weight: 700;
+}
+.article-card-coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f2f5f2;
+}
+.article-card-coming-soon h3 { margin-top: 38px; }
+.article-card .coming-soon-label {
+  margin-top: auto;
+  padding-top: 18px;
+  color: #7a8794;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
 .article-grid .article-card-featured { display: flex; flex-direction: column; align-items: flex-start; }
 .article-grid .article-card-featured .card-link { margin-top: auto; padding-top: 18px; }
 .card-link {
@@ -251,6 +272,16 @@ h1 {
   color: #697b8b;
   font-size: 16px;
   line-height: 25px;
+}
+.article-author {
+  margin: 22px 0 0;
+  color: #7a8794;
+  font-size: 12px;
+  letter-spacing: .2px;
+}
+.article-author span {
+  color: #123b68;
+  font-weight: 700;
 }
 .article-body {
   max-width: 760px;
@@ -357,6 +388,61 @@ h1 {
 }
 .article-references h2 { color: #123b68; }
 .article-references a { color: #123b68; overflow-wrap: anywhere; }
+.writers {
+  padding: 82px 24px 96px;
+  background: #f2f5f2;
+}
+.writers-inner {
+  max-width: 1006px;
+  margin: 0 auto;
+}
+.writers h2 {
+  margin: 12px 0 32px;
+  color: #123b68;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 400;
+}
+.writer-profile {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  max-width: 700px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e3e8ec;
+}
+.writer-monogram {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  background: #123f70;
+  color: #fff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 25px;
+}
+.writer-role {
+  margin: 0 0 7px;
+  color: #9a7a38;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+.writer-profile h3 {
+  margin: 0 0 10px;
+  color: #123b68;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+}
+.writer-profile div:last-child > p:last-child {
+  margin: 0;
+  color: #697b8b;
+  font-size: 14px;
+  line-height: 23px;
+}
 @media (max-width: 1100px) {
   .hero-content { width: calc(100% - 120px); }
   .journal-card { width: calc(100% - 120px); }
@@ -382,4 +468,8 @@ h1 {
   .article-lead { font-size: 19px; line-height: 31px; }
   .principle { grid-template-columns: 42px 1fr; gap: 12px; }
   .bigger-challenge { padding: 30px 24px; }
+  .writers { padding: 65px 24px; }
+  .writers h2 { font-size: 32px; }
+  .writer-profile { grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 20px; }
+  .writer-monogram { width: 56px; height: 56px; font-size: 20px; }
 }
