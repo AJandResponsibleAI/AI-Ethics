@@ -301,6 +301,16 @@ h1 {
   line-height: 23px;
   font-style: italic;
 }
+.principle blockquote strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #9a7a38;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  line-height: 14px;
+  letter-spacing: 1.4px;
+  font-style: normal;
+}
 .bigger-challenge {
   margin: 70px 0 45px;
   padding: 42px;
@@ -329,6 +339,16 @@ h1 {
   font-size: 30px;
   line-height: 38px;
 }
+.author-note {
+  margin-top: 40px;
+  padding: 24px 28px;
+  background: #f4f7f8;
+  color: #314457;
+  font-size: 15px;
+  line-height: 25px;
+}
+.author-note .article-kicker { margin-top: 0; }
+.author-note p:last-child { margin-bottom: 0; }
 .article-references {
   margin-top: 55px;
   color: #697b8b;
